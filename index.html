@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Harikumaran S, ECE graduate in Chennai pursuing software development roles. Explore projects, skills, and internship experience.">
+  <title>Harikumaran S | Portfolio</title>
+  <style>
+:root {
+  color-scheme: dark;
+  --background: #111621;
+  --surface: #1a2333;
+  --text: #f4f5fa;
+  --muted: #b7c4d7;
+  --accent: #b9f09e;
+  --line: #38465c;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+p { margin: 0 0 1rem; color: var(--muted); }
+h1, h2, h3 { margin: 0; line-height: 1.15; }
+h2 { font-size: clamp(1.85rem, 4vw, 2.6rem); letter-spacing: -.045em; margin-bottom: 1.5rem; }
+h3 { font-size: 1.25rem; margin-bottom: .7rem; }
+.shell { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
+.skip { position: absolute; top: 1rem; left: 1rem; transform: translateY(-200%); }
+.skip:focus { transform: none; background: var(--background); z-index: 1; }
+.site-header, .contact { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.site-header { padding: 1.3rem 0; border-bottom: 1px solid var(--line); }
+.wordmark { font-weight: 750; font-size: 1.15rem; }
+.wordmark span, h1 span { color: var(--accent); }
+nav { display: flex; flex-wrap: wrap; gap: .35rem 1.35rem; }
+nav a, .wordmark, .button { text-decoration: none; }
+nav a { color: var(--muted); }
+nav a:hover { color: var(--accent); }
+.hero { display: grid; grid-template-columns: 1.55fr 1fr; gap: 2rem; align-items: center; padding: clamp(3.5rem, 9vw, 7rem) 0; }
+.eyebrow { color: var(--accent); font-size: .875rem; font-weight: 650; letter-spacing: .06em; }
+h1 { font-size: clamp(2.65rem, 7vw, 6.2rem); letter-spacing: -.075em; }
+.role { margin: .9rem 0 .7rem; color: var(--text); font-size: clamp(1.1rem, 2.5vw, 1.5rem); }
+.intro { max-width: 52ch; margin-bottom: 1.5rem; }
+.button { display: inline-block; padding: .65rem 1.1rem; border-radius: .4rem; background: var(--accent); color: #142116; font-weight: 750; }
+.button:hover { background: #dbffc8; }
+.monogram {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.15;
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+  background: repeating-linear-gradient(0deg, transparent 0 30px, #ffffff12 31px 32px),
+    repeating-linear-gradient(90deg, transparent 0 30px, #ffffff12 31px 32px),
+    radial-gradient(ellipse at center, #324c3a, #192334 73%);
+}
+.monogram span { font-size: clamp(4rem, 10vw, 9rem); line-height: 1; letter-spacing: -.1em; padding-right: .1em; font-weight: 800; color: var(--accent); }
+.section { padding: 2.8rem 0; border-top: 1px solid var(--line); }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.card { padding: clamp(1.25rem, 3vw, 2rem); background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: .7rem; }
+.card h3 { font-size: clamp(1.35rem, 3vw, 1.85rem); }
+.card p:last-child, .entry p:last-child, .contact p { margin-bottom: 0; }
+.solar { border-top-color: #ffd79c; }
+.solar .eyebrow { color: #ffd79c; }
+.entry { border-left: 2px solid var(--line); padding-left: 1rem; }
+.entry p { margin-bottom: .6rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 1.4rem; }
+.tags li { color: var(--muted); background: var(--surface); border: 1px solid var(--line); padding: .2rem .65rem; border-radius: .4rem; }
+.learning { padding-left: 1.2rem; margin: 0 0 1.4rem; color: var(--muted); }
+.contact h2 { margin-bottom: .55rem; }
+.footer { padding: 1.5rem 0; border-top: 1px solid var(--line); color: var(--muted); }
+
+@media (max-width: 42rem) {
+  .shell { width: calc(100% - 2rem); }
+  .hero, .grid { grid-template-columns: 1fr; }
+  .monogram { display: none; }
+}
+
+/* Portfolio layout */
+:root {
+  --background: #10101b;
+  --surface: #191a2a;
+  --text: #f8f5ff;
+  --muted: #c4c1d6;
+  --accent: #d8ff8b;
+  --line: #39394f;
+}
+body {
+  background: radial-gradient(ellipse at 78% 7%, #30234d 0, transparent 32rem), var(--background);
+}
+.site-header { padding-block: 1.65rem; }
+.hero { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); }
+h1 { max-width: 9ch; font-size: clamp(3.3rem, 8.8vw, 7rem); line-height: .91; }
+.role { margin-top: 1.5rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.button { border: 1px solid transparent; border-radius: 99px; padding: .75rem 1.25rem; }
+.secondary { background: transparent; color: var(--text); border-color: var(--line); }
+.secondary:hover { background: var(--surface); }
+.profile { overflow: hidden; border-radius: 1.35rem; border: 1px solid #68568a; background: #19182b; }
+.profile-art {
+  min-height: clamp(13rem, 25vw, 20rem);
+  display: grid;
+  place-items: center;
+  background: repeating-radial-gradient(ellipse at center, transparent 0 18px, #ccb5ff30 19px 20px, transparent 21px 34px),
+    linear-gradient(135deg, #50348d, #201b38 62%, #39315d);
+}
+.profile-art span {
+  font-size: clamp(5rem, 12vw, 10rem);
+  font-weight: 850;
+  line-height: 1;
+  letter-spacing: -.15em;
+  padding-right: .15em;
+  color: #e1d2ff;
+  text-shadow: 0 8px 30px #191026;
+}
+.profile-data { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.profile-data div { padding: 1rem; }
+.profile-data div + div { border-left: 1px solid var(--line); }
+.profile-data strong, .profile-data span { display: block; }
+.profile-data strong { color: var(--accent); font-size: clamp(1.3rem, 3vw, 2rem); line-height: 1.2; }
+.profile-data span { color: var(--muted); font-size: .875rem; }
+.section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.card { display: flex; flex-direction: column; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 1.15rem; }
+.card-copy { padding: clamp(1.25rem, 3vw, 2rem); }
+.project-visual { display: grid; align-items: center; min-height: 11.5rem; padding: 1rem; border-bottom: 1px solid var(--line); }
+.weather-visual {
+  color: #e1ffdc;
+  background: repeating-linear-gradient(158deg, transparent 0 25px, #b2ffd925 26px 27px),
+    radial-gradient(ellipse at bottom left, #27685d, #142f34 70%);
+}
+.solar-visual {
+  color: #ffeacd;
+  background: repeating-radial-gradient(circle at 85% 100%, transparent 0 22px, #ffe1ab27 23px 24px),
+    radial-gradient(ellipse at bottom right, #854e3c, #39243a 74%);
+}
+.flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; list-style: none; margin: 0; padding: 0; }
+.flow li { display: grid; place-items: center; text-align: center; padding: .65rem .25rem; border: 1px solid currentColor; border-radius: .5rem; background: #151427ba; font-size: .875rem; line-height: 1.3; }
+.entry { padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid #bca6fd; border-radius: .65rem; }
+.contact { padding: 2rem clamp(1.25rem, 4vw, 3rem); margin-bottom: 2rem; background: linear-gradient(120deg, #292041, #1e2035); border: 1px solid #68568a; border-radius: 1rem; }
+
+@media (max-width: 42rem) {
+  .hero { grid-template-columns: 1fr; }
+  .profile-art { min-height: 11rem; }
+  .project-visual { min-height: 8rem; }
+}
+@media (max-width: 24rem) {
+  h1 { font-size: clamp(2.45rem, 12vw, 3.3rem); }
+  .flow { grid-template-columns: 1fr; }
+}
+
+/* Bright editorial palette */
+:root {
+  color-scheme: light;
+  --background: #f9f7ff;
+  --surface: #fff;
+  --text: #20153b;
+  --muted: #514869;
+  --accent: #6335cb;
+  --line: #d9d1eb;
+}
+body { background: radial-gradient(ellipse at 82% 2%, #eee0ff, transparent 36rem), var(--background); }
+.shell { width: min(72rem, calc(100% - 3rem)); }
+.wordmark { font-size: 1.25rem; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+.hero {
+  margin-top: 1.5rem;
+  padding: clamp(1.5rem, 5vw, 4.5rem);
+  border-radius: clamp(1.1rem, 3vw, 2rem);
+  color: #fff;
+  background: radial-gradient(ellipse at 100% 0%, #ab4f94, transparent 54%),
+    linear-gradient(128deg, #24144d, #493091 64%, #6248c6);
+}
+.hero h1 { margin-left: -.045em; font-size: clamp(3.2rem, 8vw, 6.8rem); }
+.hero h1 span, .hero .eyebrow { color: #ffdb91; }
+.hero p { color: #f7f0ff; }
+.button { background: #ffdb91; color: #2d1d42; }
+.button:hover { background: #ffe9bf; }
+.secondary { color: #fff; background: #ffffff12; border-color: #ffffff78; }
+.secondary:hover { color: #291941; background: #fff; }
+.profile { border-color: #ffffff78; background: #291a55; box-shadow: 0 1.25rem 2.5rem #160e383b; }
+.profile-art {
+  background: repeating-radial-gradient(ellipse at 74% 38%, transparent 0 16px, #fff5 17px 18px, transparent 19px 28px),
+    linear-gradient(145deg, #ffd384, #ee84a6 49%, #9874f0);
+}
+.profile-art span { color: #281447; text-shadow: 0 2px #ffffff8c; }
+.profile-data strong { color: #ffdb91; }
+.profile-data span { color: #eee3ff; }
+.profile-data div + div { border-color: #ffffff40; }
+#projects { border-top: 0; }
+.card { box-shadow: 0 .7rem 1.8rem #3020570d; }
+.project-visual { min-height: 13rem; }
+.weather-visual {
+  color: #123e40;
+  background: repeating-linear-gradient(146deg, transparent 0 24px, #155c6026 25px 26px),
+    linear-gradient(145deg, #c6fae8, #8bd5ee);
+}
+.solar-visual {
+  color: #593421;
+  background: repeating-radial-gradient(circle at 85% 100%, transparent 0 22px, #94401326 23px 24px),
+    linear-gradient(145deg, #ffe6aa, #f8a6b0);
+}
+.flow li { background: #ffffffe0; border-color: #ffffffa0; min-height: 3.8rem; font-weight: 650; }
+.solar .eyebrow { color: #9c3d2d; }
+.skills .grid > div { padding: 1.35rem; border-radius: .8rem; background: #eee6ff; }
+.skills .grid > div + div { background: #e3f6f4; }
+.contact { color: #fff; background: linear-gradient(115deg, #42217f, #7246bf 65%, #984b93); }
+.contact p { color: #f6ecff; }
+a:focus-visible { outline: 3px solid #a763f5; outline-offset: 4px; }
+@media (max-width: 42rem) {
+  .shell { width: calc(100% - 2rem); }
+  .hero h1 { font-size: clamp(2.4rem, 11vw, 4.6rem); }
+  .project-visual { min-height: 9rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+
+/* Keep the full name together at narrow viewport widths. */
+.hero > div { container-type: inline-size; }
+.hero h1 {
+  max-width: none;
+  white-space: nowrap;
+  font-size: min(6.8rem, 12.5vw, 13.5cqi);
+}
+
+</style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell site-header">
+    <a class="wordmark" href="#main">Harikumaran S<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Chennai, Tamil Nadu</p>
+        <h1 id="name">Harikumaran S<span>.</span></h1>
+        <p class="role">ECE GRADUATE</p>
+        <p class="intro">I am an Electronics and Communication Engineering graduate with academic project experience in sensor-based speed control, wireless communication, and thermoelectric cooling. My technical foundation includes Python and web technologies, along with practical experience in Core Java and SQL gained through an internship.</p>
+        <div class="actions"><a class="button" href="#projects">Explore projects</a><a class="button secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <aside class="profile" aria-label="Profile highlights">
+        <div class="profile-art" aria-hidden="true"><span>HS</span></div>
+        <div class="profile-data"><div><strong>900+</strong><span>SkillRack problems solved</span></div><div><strong>4 weeks</strong><span>Core Java and SQL internship</span></div></div>
+      </aside>
+    </section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Academic projects</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="project-visual weather-visual">
+            <ol class="flow" aria-label="Weather adaptation design flow"><li>Weather sensing</li><li>Real-time monitoring</li><li>Speed adjustment</li></ol>
+          </div>
+          <div class="card-copy">
+          <p class="eyebrow">Sensors · Wireless communication</p>
+          <h3>Weather Adaptable Electrical Two-Wheeler</h3>
+          <p>Designed an electric two-wheeler system that uses sensors to detect weather conditions and adjust speed automatically. Real-time monitoring and wireless communication support the rider safety design.</p>
+          </div>
+        </article>
+        <article class="card solar">
+          <div class="project-visual solar-visual">
+            <ol class="flow" aria-label="Helmet cooling design flow"><li>Solar energy</li><li>Peltier module</li><li>Helmet cooling</li></ol>
+          </div>
+          <div class="card-copy">
+          <p class="eyebrow">Solar energy · Thermoelectric cooling</p>
+          <h3>Solar-Powered Peltier Cooler Helmet</h3>
+          <p>Designed a helmet cooling system that uses solar energy to power a Peltier module. The module uses the thermoelectric effect to provide cooling and improve rider comfort.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience and education</h2>
+      <div class="grid">
+        <article class="entry">
+          <p class="eyebrow">Four-week internship</p>
+          <h3>Core Java and SQL</h3>
+          <p>AK Solutions Pvt. Ltd.</p>
+          <p>Completed hands-on training in Core Java and SQL.</p>
+        </article>
+        <article class="entry">
+          <p class="eyebrow">2022–2026</p>
+          <h3>B.E. in Electronics and Communication Engineering</h3>
+          <p>R.M.K. College of Engineering and Technology</p>
+          <p>Telecommunication specialization · CGPA 7/10</p>
+        </article>
+      </div>
+    </section>
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills and learning</h2>
+      <div class="grid">
+        <div>
+          <h3>Programming</h3>
+          <ul class="tags"><li>Python</li><li>C</li><li>C++</li><li>Java</li><li>SQL</li><li>Web technologies</li></ul>
+          <h3>AI tools</h3>
+          <ul class="tags"><li>Copilot</li><li>Claude</li><li>ChatGPT</li></ul>
+        </div>
+        <div>
+          <h3>Problem-solving and coursework</h3>
+          <ul class="learning">
+            <li>Solved 900+ coding problems on SkillRack</li>
+            <li>Introduction to Embedded System Design, NPTEL</li>
+            <li>C and C++ coursework, Grade A</li>
+          </ul>
+          <h3>Languages</h3>
+          <p>Tamil and English</p>
+        </div>
+      </div>
+    </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Open to entry-level software development opportunities.</p>
+      </div>
+      <div class="actions">
+        <a class="button" href="mailto:harikumaran463@gmail.com">Email me</a>
+        <a class="button secondary" href="tel:+919498357180">9498357180</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/harikumaran-saravanan-655b54273/">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">Harikumaran S · Chennai, Tamil Nadu</footer>
+</body>
+</html>
