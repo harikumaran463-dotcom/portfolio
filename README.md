@@ -1,7 +1,7 @@
 
 # Harikumaran S | Personal Portfolio
 
-**[View Live Portfolio](<YOUR_PORTFOLIO_URL>)**
+**[View Live Portfolio](https://harikumaran463-dotcom.github.io/portfolio/)**
 
 ## About This Portfolio
 
